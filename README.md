@@ -6,15 +6,28 @@
 ## Description
 This project accompanies a presentation within the AMS short course, "[GOES-R and JPSS Satellite Data and Tools Available through Cloud Service Providers](https://www.ametsoc.org/index.cfm/ams/education-careers/careers/professional-development/short-courses/goes-r-and-jpss-satellite-data-and-tools-available-through-cloud-service-providers/)." It is divided into two sections: in-class and at-home. 
 
-The in-class folder walks the user chronologically through 1) a Jupyter Notebook aimed to help users learn to access data on the AWS, Azure, and Google clouds, 2) an interactive Jupyter Notebook that allows users to request GOES-R data from the AWS cloud, then visualize the results, and 3) an interactive Jupyter Notebook that allows for the visualization of JPSS data from the AWS cloud. 
+The in-class folder walks the user chronologically through 1) a Jupyter Notebook aimed to help users learn to access data on the AWS, Azure, and Google clouds, 2) an interactive Jupyter Notebook that allows users to request GOES-R data from the AWS cloud, then visualize the results, and 3) an interactive Jupyter Notebook that allows for the visualization of JPSS data from the AWS cloud. The in-class scripts are meant to be used as a foundation for cloud access and satellite studies, with no coding experience required and the extensive use of Widgets, or drop-down menus to make any selections. 
 
-The at-home folder provides scripts aimed to facilitate access of GOES-R and JPSS data from each of the CSPs outside of the workshop, where participants are encouraged to download and alter the code within each notebook to make it specific to their own research. 
+The at-home folder provides scripts to facilitate access of GOES-R and JPSS data from each of the Cloud Service Providers (CSPs), and is intended for scientists to use as a starting point in their research using satellite datasets in the cloud. There are no Widgets in these scripts, so some familiarity with Python code and cloud access is required to produce meaningful results. 
+
+After walking through the in-class and at-home scripts, the participant should be able to download and begin altering the at-home scripts to perform cloud-based analysis specific to their own research. 
+
+## How-to
+##### in-class (satellite visualization): 
+1. **Under "Importing":** Run the first cell to install all required packages. 
+2. **Under "Defining":** Run all of the definition cells, so your code knows how to access and plot the data.
+3. **Under "Choosing your variables!":** Run one cell, then make your selection from the drop-down menu that appears -> run the following cell, then make your selection from the drop-down menu that appears -> et cetera. Note: if you re-run the cell _above_ the drop-down menu, the your selection will be reset. Always make sure to run the cell _after_ the drop-down menu.
+
+##### at-home (satellite visualization): 
+1. **Under "Importing":** Run the first cell to install all required packages. 
+2. **Under "Defining":** Run all of the definition cells, so your code knows how to access and plot the data.
+3. **Under "Satellite parameters!":** Change the input variables (satellite, product, date/time, etc.) to reflect the information you would like to visualize. If you don't know which options are available for input variables, refer to the CSP's data page (via the [NODD website](https://www.noaa.gov/nodd/datasets)) and the finding-products notebook in the in-class folder for guidance.
 
 ## For reference
-The organizations supporting this work include the North Carolina Institute for Climate Studies ([NCICS](https://ncics.org)), which operates under Cooperative Institute for Satellite Earth System Studies (CISESS), and the NOAA Open Data Dissemination ([NODD](https://www.noaa.gov/information-technology/open-data-dissemination)) program. 
+The organizations supporting this work include the North Carolina Institute for Climate Studies ([NCICS](https://ncics.org)), which operates under Cooperative Institute for Satellite Earth System Studies (CISESS) with the National Oceanic and Atmopsheric Administration ([NOAA](https://www.noaa.gov)), and the NOAA Open Data Dissemination ([NODD](https://www.noaa.gov/information-technology/open-data-dissemination)) program. 
 
 ## Support
-If you have any questions about this short course, please contact __________. 
+If you have any questions about this short course, please contact ______. 
 
 ## Authors and acknowledgment
 Thank you to Denis Willett, Jenny Dissen, Nicholas Shanahan, Liz Cox, and Kate Szura for their assistance in developing the ideas and content within this course. Many additional acknowledgements to the scientists who work with JPSS and GOES-R data, who were instrumental in providing the context required to create this course.  
